@@ -44,11 +44,15 @@ export default function WorkCarousel() {
             )}
           >
             <img src={p.src} alt="" draggable={false} className="absolute inset-0 size-full select-none object-cover" />
-            <span className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent" />
+            <span className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent" />
             <span className="absolute right-4 top-4 text-[11px] text-white/60">{p.code}</span>
             <span className="absolute inset-x-5 bottom-5">
               <span className="block text-[10px] uppercase tracking-[0.25em] text-white/65">{p.category}</span>
               <span className="mt-1 block font-serif text-[1.75rem] leading-tight text-white">{p.title}</span>
+              {p.problem && (
+                <span className="mt-2 line-clamp-3 block text-[13px] leading-snug text-white/80">{p.problem}</span>
+              )}
+              <span className="mt-3 block text-[10px] uppercase tracking-[0.25em] text-white/60">Tap to read more</span>
             </span>
           </button>
         ))}

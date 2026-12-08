@@ -15,9 +15,12 @@ export const profile = {
   // Shown next to the clock with a pulsing dot. Set to "" to hide.
   status: "Open to work",
   email: "dhruvpatil979@gmail.com",
+  // A PDF in /public, offered as "CV" in the menus and contact links.
+  cv: asset("/Dhruv-Patil-CV.pdf"),
   socials: [
     { label: "GitHub", href: "https://github.com/Drvptl2106" },
     { label: "LinkedIn", href: "https://www.linkedin.com/in/dhruv-patil21/" },
+    { label: "CV", href: asset("/Dhruv-Patil-CV.pdf") },
   ],
 };
 
