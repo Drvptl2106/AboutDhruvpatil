@@ -58,7 +58,7 @@ export const HoverExpand_001 = ({
   className?: string;
   show?: boolean;
 }) => {
-  const [active, setActive] = useState(1);
+  const [active, setActive] = useState(0);
   const { mobile, open, closed, height } = usePanelSize(images.length);
 
   return (

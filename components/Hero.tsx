@@ -66,7 +66,12 @@ export default function Hero({ show }: { show: boolean }) {
             <em className="italic text-muted">where I&apos;ve been</em>
           </Reveal>
         </h1>
-        <Reveal show={show} delay={0.7} className="mt-10">
+        <Reveal show={show} delay={0.6} className="mt-8">
+          <p className="max-w-md text-sm leading-relaxed text-muted">
+            Business and data analyst. I find what&apos;s broken in how work gets done, and design the fix.
+          </p>
+        </Reveal>
+        <Reveal show={show} delay={0.7} className="mt-8">
           <p className="text-[11px] uppercase tracking-[0.3em] text-subtle">Scroll to follow it</p>
         </Reveal>
         <span className="mt-4 h-14 w-px bg-gradient-to-b from-subtle to-transparent" />

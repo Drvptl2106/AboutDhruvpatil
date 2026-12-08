@@ -12,8 +12,8 @@ const serif = Instrument_Serif({
 const sans = Inter({ subsets: ["latin"], variable: "--font-sans" });
 
 export const metadata: Metadata = {
-  title: "Dhruv — Portfolio",
-  description: "Selected work, experience and education of Dhruv Patil.",
+  title: "Dhruv Patil | Business and Data Analyst",
+  description: "Dhruv Patil, business and data analyst in Newcastle upon Tyne. Selected work, experience and education.",
 };
 
 // Lets the page use the full screen on phones with a notch / home bar.

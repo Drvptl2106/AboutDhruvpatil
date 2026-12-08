@@ -31,6 +31,11 @@ export default function HeroMobile({ show }: { show: boolean }) {
           <em className="italic text-muted">where I&apos;ve been</em>
         </Reveal>
       </h1>
+      <Reveal show={show} delay={0.6} className="mt-6">
+        <p className="max-w-xs text-sm leading-relaxed text-muted">
+          Business and data analyst. I find what&apos;s broken in how work gets done, and design the fix.
+        </p>
+      </Reveal>
     </section>
   );
 }

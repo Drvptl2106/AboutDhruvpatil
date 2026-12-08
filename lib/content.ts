@@ -14,11 +14,10 @@ export const profile = {
   timeZone: "Europe/London",
   // Shown next to the clock with a pulsing dot. Set to "" to hide.
   status: "Open to work",
-  email: "hello@example.com",
+  email: "dhruvpatil979@gmail.com",
   socials: [
     { label: "GitHub", href: "https://github.com/Drvptl2106" },
-    { label: "LinkedIn", href: "#" },
-    { label: "Instagram", href: "#" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/dhruv-patil21/" },
   ],
 };
 
@@ -34,9 +33,9 @@ export const work: WorkItem[] = [
     title: "BreakPoint",
     category: "Product · EE",
     problem:
-      "Colleagues were losing track of break time, and team leaders only saw break data days later — too late for fair, timely feedback.",
+      "Colleagues were losing track of break time, and team leaders only saw break data days later, too late for fair, timely feedback.",
     solution:
-      "Defined the requirements and business rules for a live break tracker with agent and team-leader views, and built it with AI coding tools. Built for me first; now rolling out to our 15-person team.",
+      "Defined the rules for a live break tracker, built it with AI coding tools and piloted it with my 15 person team. Adoption stayed low: the policy already allowed extra time and nobody wanted to feel watched. Lesson: fix the policy and incentives before the tool.",
   },
   {
     src: asset("/images/work/02.svg"),
@@ -74,7 +73,7 @@ export const work: WorkItem[] = [
     code: "# 05",
     title: "Last-Mile Delivery",
     category: "Optimisation · MSc",
-    problem: "15-minute delivery from dark stores in semi-urban India, within real limits on traffic, riders and location.",
+    problem: "15 minute delivery from dark stores in semi-urban India, within real limits on traffic, riders and location.",
     solution:
       "Modelled the delivery zones as a linear programming problem in Python, with constraints for traffic, rider capacity and location.",
   },
@@ -89,40 +88,41 @@ export type TimelineItem = {
 
 export const experience: TimelineItem[] = [
   {
-    period: "Jun 2026 — Now",
+    period: "Jun 2026 to Now",
     title: "Sales Guide",
     place: "EE (BT Group), Newcastle upon Tyne",
-    detail: "Built BreakPoint, a live break tracker now rolling out to our team.",
+    detail: "Sales role in a busy contact centre. Designed, built and piloted BreakPoint, a live break tracker, with my 15 person team.",
   },
   {
-    period: "Dec 2024 — Jun 2026",
-    title: "Foods A&A Assistant (Part-time)",
+    period: "Dec 2024 to Jun 2026",
+    title: "Foods A&A Assistant (Part time)",
     place: "Marks & Spencer, Newcastle upon Tyne",
+    detail: "Busy food floor alongside my MSc. Co built a live dashboard and leaderboard game that made food waste checks visible and fair.",
   },
   {
-    period: "Feb 2025 — Jan 2026",
+    period: "Feb 2025 to Jan 2026",
     title: "Business Analyst (Volunteer)",
     place: "GDP Foundation (NGO), Remote",
-    detail: "Unpaid, project-based work alongside my MSc. Started as Data Analyst Intern (Sep 2024 – Feb 2025).",
+    detail: "Project based work alongside my MSc: requirements, process maps and KPI dashboards, and analysis for a national study on ageing recognised by NITI Aayog. Started as Data Analyst Intern (Sep 2024 to Feb 2025).",
   },
   {
-    period: "Aug 2024 — Jan 2026",
+    period: "Aug 2024 to Jan 2026",
     title: "Freelance Business Analyst",
     place: "Visionize Consultancy, Remote",
-    detail: "Project-based freelance work with small businesses, alongside my MSc.",
+    detail: "Freelance work with small businesses alongside my MSc: Power BI dashboards, and a data pipeline that replaced one client's manual data gathering.",
   },
 ];
 
 export const education: TimelineItem[] = [
   {
-    period: "Sep 2024 — Sep 2025",
+    period: "Sep 2024 to Sep 2025",
     title: "MSc Business Analytics (Distinction)",
     place: "Newcastle University",
     detail:
       "Vice Chancellor's International Scholarship. Stakeholder Management, Project Management, Data-Driven Decision Making, Operational Analytics, Business Modelling, Business Visualisation.",
   },
   {
-    period: "Sep 2021 — May 2024",
+    period: "Sep 2021 to May 2024",
     title: "BSc Data Science · CGPA 8.5",
     place: "Goa University",
     detail:
@@ -141,7 +141,7 @@ export const music = {
   // Both values are safe to publish. Leave empty to show `onRepeat` instead.
   lastfm: { user: "drvptl", apiKey: "39383ccd1cb04a73a3aea82913bbf784" },
   // Shown when Last.fm isn't set up (or can't be reached).
-  onRepeat: { title: "Song title", artist: "Artist", href: "" },
+  onRepeat: { title: "My Spotify", artist: "Dhruv Patil", href: "https://open.spotify.com/user/31k2kqlynlnuql57zvu4pamlt3ty" },
 };
 
 export type Artist = {
@@ -168,7 +168,7 @@ const spotifyArtist = (name: string, id: string, image: string, extra?: Partial<
 // About — a draft in your voice; rewrite freely. Each word lights up as you scroll.
 export const about = {
   statement:
-    "If you want to know me, listen to what I'm listening to. Music is what defines me — it's on before I start anything and it's still playing when I'm done. It shapes how I think, how I work, and the rhythm I try to put into everything I build.",
+    "If you want to know me, listen to what I'm listening to. Music is what defines me. It's on before I start anything and it's still playing when I'm done. It shapes how I think, how I work, and the rhythm I try to put into everything I build.",
   // The artist wall. Photos are each artist's image on Spotify; add a `song`
   // to any of them to show "start with…" on hover. `featured` ones fill the
   // middle column.
