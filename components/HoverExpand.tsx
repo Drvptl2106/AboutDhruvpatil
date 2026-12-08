@@ -39,9 +39,12 @@ function usePanelSize(count: number) {
   if (mobile) {
     return { mobile, open: clamp(vp.h * 0.3, 180, 280), closed: 30, height: 0 };
   }
-  const open = clamp(vp.w * 0.27, 260, 420);
-  const room = Math.min(vp.w - 120, 1100) - open - (count - 1) * 4;
-  return { mobile, open, closed: clamp(room / (count - 1), 36, 64), height: clamp(vp.h * 0.42, 280, 400) };
+  // Fill the screen: the strip spans most of the width and the room left
+  // under the title, with the open panel taking the lion's share.
+  const strip = Math.min(vp.w - 160, 1560);
+  const closed = clamp(vp.w * 0.045, 44, 84);
+  const open = strip - (count - 1) * (closed + 4);
+  return { mobile, open, closed, height: clamp(vp.h - 380, 300, 600) };
 }
 
 /**
@@ -92,7 +95,7 @@ export const HoverExpand_001 = ({
                     initial={{ opacity: 0 }}
                     animate={{ opacity: 1 }}
                     exit={{ opacity: 0 }}
-                    className="absolute z-10 h-full w-full bg-gradient-to-t from-black/85 via-black/45 to-transparent"
+                    className="absolute z-10 h-full w-full bg-gradient-to-tr from-black/95 via-black/65 to-black/0"
                   />
                 )}
               </AnimatePresence>
@@ -107,9 +110,9 @@ export const HoverExpand_001 = ({
                   >
                     <div>
                       <p className="text-[10px] uppercase tracking-[0.25em] text-white/60">{image.category}</p>
-                      <p className="mt-1 whitespace-nowrap font-serif text-2xl text-white">{image.title}</p>
+                      <p className="mt-1 whitespace-nowrap font-serif text-3xl text-white">{image.title}</p>
                       {(image.problem || image.solution) && (
-                        <dl className="mt-3 w-[min(340px,24vw)] space-y-2 text-[11.5px] leading-snug text-white/85">
+                        <dl className="mt-3 w-[min(520px,34vw)] space-y-2 text-[13px] [@media(min-height:860px)]:text-[14px] leading-snug text-white/85">
                           {image.problem && (
                             <div className="flex gap-2">
                               <dt className="w-16 shrink-0 text-[9px] uppercase tracking-[0.2em] text-white/50">Problem</dt>
@@ -132,7 +135,7 @@ export const HoverExpand_001 = ({
                   </motion.div>
                 )}
               </AnimatePresence>
-              <img src={image.src} className="size-full object-cover" alt={image.alt} />
+              <img src={image.src} className="size-full object-cover object-[50%_15%]" alt={image.alt} />
             </motion.div>
           );
         })}
