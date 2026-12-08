@@ -11,9 +11,17 @@ const serif = Instrument_Serif({
 
 const sans = Inter({ subsets: ["latin"], variable: "--font-sans" });
 
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://drvptl2106.github.io/AboutDhruvpatil/";
+const title = "Dhruv Patil | Business and Data Analyst";
+const description =
+  "Dhruv Patil, business and data analyst in Newcastle upon Tyne. Selected work, experience and education.";
+
 export const metadata: Metadata = {
-  title: "Dhruv Patil | Business and Data Analyst",
-  description: "Dhruv Patil, business and data analyst in Newcastle upon Tyne. Selected work, experience and education.",
+  metadataBase: new URL(siteUrl),
+  title,
+  description,
+  openGraph: { type: "website", url: siteUrl, title, description, siteName: "Dhruv Patil", images: ["og.png"] },
+  twitter: { card: "summary_large_image", title, description, images: ["og.png"] },
 };
 
 // Lets the page use the full screen on phones with a notch / home bar.

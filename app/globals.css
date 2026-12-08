@@ -174,3 +174,8 @@ html.intro-skip #black-reveal { display: none; }
   }
   #intro, #black-reveal { display: none; }
 }
+
+/* Section headings clear the fixed phone header when jumped to. */
+section[id] {
+  scroll-margin-top: 72px;
+}

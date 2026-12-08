@@ -175,6 +175,9 @@ export default function Corners({ show }: { show: boolean }) {
             );
           })}
         </ul>
+        <a href={profile.cv} target="_blank" rel="noreferrer" className="block pb-1.5 opacity-50 transition-opacity hover:opacity-100">
+          CV <span aria-hidden>↗</span>
+        </a>
         <ThemeToggle className="pb-1.5" />
       </motion.nav>
 

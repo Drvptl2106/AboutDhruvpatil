@@ -17,7 +17,12 @@ export default function MobileHeader({ show }: { show: boolean }) {
       <a href="#top" className="text-[11px] uppercase tracking-[0.25em]">
         {profile.name}
       </a>
-      <ThemeToggle className="text-[11px] uppercase tracking-[0.2em]" />
+      <span className="flex items-center gap-5">
+        <a href={profile.cv} target="_blank" rel="noreferrer" className="text-[11px] uppercase tracking-[0.2em] text-muted">
+          CV <span aria-hidden>↗</span>
+        </a>
+        <ThemeToggle className="text-[11px] uppercase tracking-[0.2em]" />
+      </span>
     </motion.header>
   );
 }
