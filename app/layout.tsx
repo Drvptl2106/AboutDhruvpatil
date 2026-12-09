@@ -11,7 +11,7 @@ const serif = Instrument_Serif({
 
 const sans = Inter({ subsets: ["latin"], variable: "--font-sans" });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://drvptl2106.github.io/AboutDhruvpatil/";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://dhruvpatil.co.uk/";
 const title = "Dhruv Patil | Business and Data Analyst";
 const description =
   "Dhruv Patil, business and data analyst in Newcastle upon Tyne. Selected work, experience and education.";

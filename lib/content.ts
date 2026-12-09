@@ -14,7 +14,7 @@ export const profile = {
   timeZone: "Europe/London",
   // Shown next to the clock with a pulsing dot. Set to "" to hide.
   status: "Open to work",
-  email: "dhruvpatil979@gmail.com",
+  email: "dhruv@dhruvpatil.co.uk",
   // A PDF in /public, offered as "CV" in the menus and contact links.
   cv: asset("/Dhruv-Patil-CV.pdf"),
   socials: [
